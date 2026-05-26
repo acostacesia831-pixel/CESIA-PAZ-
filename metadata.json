@@ -1,0 +1,6 @@
+{
+  "name": "Inversiones Acosta Paz",
+  "description": "El sitio oficial e inteligente de Supermercado Inversiones Acosta Paz. Explora productos frescos del día, elabora recetas gourmet asistidas por Inteligencia Artificial y programa envíos rápidos a domicilio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
